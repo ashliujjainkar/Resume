@@ -1,0 +1,80 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.7in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{array}
+
+\pagenumbering{gobble}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.5em, itemsep=0.2em, topsep=0.2em}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{0.5em}{0.3em}
+
+\newcommand{\name}[1]{\begin{center}\LARGE\textbf{#1}\end{center}}
+\newcommand{\contact}[1]{\begin{center}#1\end{center}}
+\newcommand{\role}[4]{\textbf{#1} \hfill #2\\\textit{#3} \hfill \textit{#4}}
+
+\begin{document}
+
+\name{Ashli Ujjainkar}
+\contact{
+City, ST \,|\, (555) 555-5555 \,|\, \href{mailto:you@email.com}{you@email.com} \,|\, 
+\href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile} \,|\, 
+\href{https://github.com/yourhandle}{github.com/yourhandle}
+}
+
+\section*{Professional Summary}
+Software Engineer with X+ years of experience building scalable backend systems and user-facing applications.
+Strong background in distributed systems, cloud services, and clean software design.
+Known for shipping reliable features quickly and collaborating effectively across product and engineering teams.
+
+\section*{Technical Skills}
+\textbf{Languages:} Python, Java, JavaScript/TypeScript, Go, SQL \\
+\textbf{Frameworks:} React, Node.js, Spring Boot, Django, FastAPI \\
+\textbf{Cloud/DevOps:} AWS, Docker, Kubernetes, Terraform, CI/CD, Linux \\
+\textbf{Databases:} PostgreSQL, MySQL, Redis, MongoDB \\
+\textbf{Practices:} System Design, REST APIs, Microservices, Testing, Agile/Scrum
+
+\section*{Professional Experience}
+\role{Senior Software Engineer}{Month YYYY -- Present}{Company Name}{City, ST}
+\begin{itemize}
+  \item Led development of a high-throughput service processing XM+ requests/day, reducing p95 latency by X\%.
+  \item Designed and launched a feature that increased user conversion by X\% and generated \$X in annual revenue.
+  \item Implemented observability improvements (metrics, logs, tracing), cutting incident resolution time by X\%.
+  \item Mentored X engineers through design reviews and pair programming; improved team velocity and code quality.
+\end{itemize}
+
+\role{Software Engineer}{Month YYYY -- Month YYYY}{Company Name}{City, ST}
+\begin{itemize}
+  \item Built and maintained REST APIs used by web/mobile clients, supporting X+ monthly active users.
+  \item Automated deployment workflows with CI/CD, reducing release time from X hours to X minutes.
+  \item Refactored legacy modules into testable components, increasing coverage from X\% to X\%.
+\end{itemize}
+
+\section*{Projects}
+\textbf{Project Name} \hfill \href{https://github.com/yourhandle/project}{GitHub Link} \\
+Tech: React, Node.js, PostgreSQL, Docker
+\begin{itemize}
+  \item Built a full-stack application that solves [problem] for [target users].
+  \item Implemented [key feature] and optimized performance by X\%.
+\end{itemize}
+
+\textbf{Project Name} \hfill \href{https://your-demo-link.com}{Live Demo} \\
+Tech: Python, FastAPI, Redis, AWS
+\begin{itemize}
+  \item Developed a production-ready API with authentication, caching, and rate limiting.
+  \item Added CI tests and monitoring to ensure reliability and maintainability.
+\end{itemize}
+
+\section*{Education}
+\textbf{B.S. in Computer Science} \hfill Month YYYY \\
+University Name, City, ST \\
+Relevant Coursework: Data Structures, Algorithms, Operating Systems, Databases, Networks
+
+\section*{Certifications (Optional)}
+AWS Certified Developer -- Associate \hfill YYYY
+
+\end{document}

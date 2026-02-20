@@ -1,0 +1,24 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.dvi
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+
+
+# Temporary/editor files
+*.swp
+*.swo
+*~
+.DS_Store
