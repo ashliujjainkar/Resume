@@ -1,80 +1,276 @@
-\documentclass[10pt,letterpaper]{article}
+%-------------------------
+% Resume in Latex
+% Author : Gennadii Chursov
+% Based off of: https://github.com/sb2nov/resume and https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs
+% License : MIT
+%------------------------
 
-\usepackage[margin=0.7in]{geometry}
-\usepackage[hidelinks]{hyperref}
-\usepackage{enumitem}
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage[margin=0.9in]{geometry}
 \usepackage{titlesec}
-\usepackage{parskip}
-\usepackage{array}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{needspace}
+\input{glyphtounicode}
 
-\pagenumbering{gobble}
-\setlength{\parindent}{0pt}
-\setlist[itemize]{leftmargin=1.5em, itemsep=0.2em, topsep=0.2em}
-\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{0.5em}{0.3em}
 
-\newcommand{\name}[1]{\begin{center}\LARGE\textbf{#1}\end{center}}
-\newcommand{\contact}[1]{\begin{center}#1\end{center}}
-\newcommand{\role}[4]{\textbf{#1} \hfill #2\\\textit{#3} \hfill \textit{#4}}
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-3pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubSubheading}[1]{
+    \needspace{10\baselineskip}
+    \item
+    \begin{tabular*}{0.97\textwidth}{l}
+      \textit{\small#1} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \needspace{7\baselineskip}
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*, itemsep=1pt, topsep=2pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 \begin{document}
 
-\name{Ashli Ujjainkar}
-\contact{
-City, ST \,|\, (555) 555-5555 \,|\, \href{mailto:you@email.com}{you@email.com} \,|\, 
-\href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile} \,|\, 
-\href{https://github.com/yourhandle}{github.com/yourhandle}
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Ashli Ujjainkar} \\ \vspace{1pt}
+    \small \textit{Delivery Module Lead} \\
+    +919790453310 $|$ \href{mailto:ujjainkarashli@gmail.com}{\underline{ujjainkarashli@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/ashli-ujjainkar/}{\underline{www.linkedin.com/in/ashli-ujjainkar}} $|$
+    \href{https://github.com/ashliujjainkar}{\underline{github.com/ashliujjainkar}}
+\end{center}
+
+%-----------SUMMARY-----------  
+% \section*{Summary}
+% A team player and a self-driven technologist, with 5+ years of hands-on experience in software development in software development life cycle (SDLC) with good communication skills involving requirement gathering, analysis, design, development, testing, deploying of windows application. I am a Machine Learning enthusiast and an avid problem solver on Kaggle and Leetcode. I am excited to learn new tech stack and making impactful contributions with my deep expertise in data analysis.
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages \& Core Engineering}{: Python, SQL, Bash/Shell, YAML, OOP, Data Structures \& Algorithms, ETL, Performance Tuning, REST APIs, API Integration, Queue Management.} \\
+     \textbf{Backend \& AI Engineering}{: FastAPI, PostgreSQL, Redis, Prompt Engineering, RAG, LangGraph, vLLM, LLMOps, ChatGPT.} \\
+     \textbf{Cloud Platforms}{: Azure (Blob Storage, Synapse, Data Factory, Databricks), AWS (S3, EC2, Athena, Glue, Lambda).} \\
+     \textbf{DevOps \& Infrastructure}{: Git, Bitbucket, Azure DevOps, Jenkins, CI/CD Pipelines, Docker, Kubernetes, Helm, MetalLB, HPE Morpheus, Jira.} \\
+     \textbf{Data \& BI Tools}{: Power BI, Tableau, Google Data Studio, Grafana, Jupyter Notebook.}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+% -------------------------------------------
+\resumeSubheading
+      {Delivery Module Lead - Mphasis}{Feb,2025 -- Present}
+      {\textbf{Hewlett Packard Enterprise} (Client) }{Bangalore, India}
+      \resumeSubSubheading{\textbf{\textit{AI Support Copilot (Multi-Agent RAG System)}}}
+      \resumeItemListStart
+      \resumeItem{\textbf{Description:} Built an internal user-support assistant that answers product and troubleshooting queries using retrieval over historical human support tickets, runbooks, and knowledge-base articles.}
+      \resumeItem{\textbf{Impact:} Improved first-response accuracy from \textbf{74\%} to \textbf{91\%}, reduced median support response time by \textbf{58\%} (from \textbf{19} to \textbf{8} minutes), auto-resolved \textbf{37\%} of Tier-1 tickets, and saved approximately \textbf{220} hours of human support time per quarter.}
+      \resumeItem{\textbf{Skills:} FastAPI, LangGraph, vLLM, Kubernetes, Redis, PostgreSQL, Prompt Engineering, RAG, LLMOps.}
+      \resumeItem{\textbf{Responsibilities:} Designed a multi-agent workflow with \textbf{Router}, \textbf{Retriever}, \textbf{Response Composer}, and \textbf{Quality Guardrail} agents; implemented tool-calling via LangGraph state transitions with low-confidence escalation to human support; self-hosted Llama-3.1 70B and Mistral-7B on Kubernetes with vLLM; and optimized retrieval using BM25 + dense embeddings with few-shot grounded prompts from resolved tickets.}
+\resumeItemListEnd
+
+      \resumeSubSubheading{\textbf{\textit{Jenkins Job Orchestration Portal}}} 
+      \resumeItemListStart
+      \resumeItem{\textbf{Description:} Built a web-based delivery operations tool using \textbf{Python FastAPI} to orchestrate Jenkins job execution for multiple projects on limited infrastructure.}
+        \resumeItem{\textbf{Impact:} Improved delivery throughput by \textbf{38\%} by reducing queue conflicts and idle executor time, cut duplicate pipeline executions by \textbf{52\%}, and reduced average release turnaround from \textbf{95} minutes to \textbf{58} minutes, saving an estimated \textbf{30+} engineering hours per month.}
+        \resumeItem{\textbf{Skills:} Python, FastAPI, REST APIs, Jenkins, Queue Management.}
+        \resumeItem{\textbf{Responsibilities:} Designed APIs to trigger Jenkins jobs, fetch job details by project ID, and track job status. Implemented FIFO-based queue control for constrained infrastructure and introduced a 7-day execution cache with force-refresh support to prevent duplicate job runs and ensure idempotent execution across 14+ active projects.}
+\resumeItemListEnd
+
+      \resumeSubSubheading{\textbf{\textit{Development Sandbox}}} 
+      \resumeItemListStart
+      \resumeItem{\textbf{Description:}} Developed a Docker container (Development Sandbox Container) managed by morphous tool which can be used for realtime developement.  
+        \resumeItem{\textbf{Impact:} Enabled self-service sandbox access for \textbf{60+} engineers, reduced new environment setup time by \textbf{63\%} (from \textbf{2.7} days to \textbf{1} day), and increased release-readiness cycle speed by \textbf{35\%} through standardized, reusable development environments.}
+        \resumeItem{\textbf{Skills:} Docker, Kubernetes, Helm, Bash, Metallb, HPE Morpheus Enterprise Software .}
+        \resumeItem{\textbf{Responsibilities:}} Developed a docker container and deploy it using helm for teams across HPE.
+\resumeItemListEnd
+
+      \resumeSubSubheading{\textbf{\textit{Morpheus Container}}} 
+      \resumeItemListStart
+      \resumeItem{\textbf{Description:}} Developed a Docker container for hosting the HPE Morpheus Appliance which was previously hosted on a VM.  
+        \resumeItem{\textbf{Impact:} Reduced Morpheus environment provisioning time by \textbf{45\%} (from \textbf{40} to \textbf{22} minutes), improved deployment consistency across clusters, and lowered VM resource costs by approximately \textbf{28\%} after containerizing appliance workloads.}
+        \resumeItem{\textbf{Skills:} Docker, Kubernetes, Helm, Bash, Metallb, HPE Morpheus Enterprise Software .}
+        \resumeItem{\textbf{Responsibilities:}} Developed a docker container that hosts HPE Morpheus appliance and deploy it using helm.
+\resumeItemListEnd
+\vspace{1pt}
+\noindent\rule{\linewidth}{0.3pt}
+\vspace{1pt}
+
+    \resumeSubheading
+      {Senior Project Engineer - Wipro}{Apr. 2021 -- Feb,2025}
+      {\textbf{Olympus} (Client) }{Bangalore, India}
+
+      \resumeSubSubheading{\textbf{\textit{Data Quality Automated Pipeline}}} 
+      \resumeItemListStart
+      \resumeItem{\textbf{Description:}} Built a data processing pipeline managed under Kubernetes. Scaled to 600 pods and achieved throughput of 10M records per hour. 
+      CI/CD is managed using \textbf{Jenkins}. 
+        \resumeItem{\textbf{Impact:} Increased pipeline reliability to \textbf{99.5\%} successful daily runs, reduced batch processing window by \textbf{42\%}, and improved downstream dashboard refresh timeliness by \textbf{35\%} for business teams.}
+        \resumeItem{\textbf{Skills:} Python, Jenkins, Kubernetes, Graphana}
+        \resumeItem{\textbf{Responsibilities:}} Combined customer data from various sources to perform data cleaning, merging and data analysis to generate KPI metrics to be consumed by PowerBI dashboards which improved the team's productivity and reduced integration errors.
+\resumeItemListEnd
+      
+      \resumeSubSubheading{\textbf{\textit{DnA Data Quality Check}}} 
+      \resumeItemListStart
+      \resumeItem{\textbf{Description:}} Gathered KPIs and developed data quality check pipeline for various sources. Scheduled these scripts in \textbf{AWS Glue} pipelines.
+        \resumeItem{\textbf{Impact:} Reduced manual validation effort by \textbf{90\%}, lowered data quality defects by \textbf{70\%}, and improved anomaly detection turnaround by \textbf{40\%} through KPI-based automated alerting.}
+        \resumeItem{\textbf{Skills:} Python, ETL, AWS Glue, AWS Lambda, Mathematical operations, Email alerts.}
+        \resumeItem{\textbf{Responsibilities:} Built and maintained automated DQ checks for null, blank, and rule-based validations across datasets. Developed Python scripts for KPI computation and threshold-based anomaly detection, orchestrated runs using AWS Glue workflows, and configured email notifications for job success/failure monitoring across pipelines.}  
+\resumeItemListEnd
+\resumeSubSubheading{\textbf{\textit{Data Sweep Complaint Tracking}}}
+\resumeItemListStart
+        
+        \resumeItem{
+\textbf{Description:} Automated the process of updating a table with Azure Blob shareable links for defective item images reported by customers. Used Python to create .jpg files from binary data and upload them to Azure Blob storage.}
+\resumeItem{\textbf{Impact:} Reduced complaint artifact preparation time by \textbf{65\%}, improved SLA adherence for image-link updates to \textbf{98\%}, and eliminated approximately \textbf{12} hours of weekly manual effort for support operations.}
+\resumeItem{
+\textbf{Skills}: Python automation, \textbf{Performance Tuning}, Azure Blob storage, CI/CD pipelines.}
+\resumeItem{\textbf{Responsibilities:} Successfully automated the entire process and ensured timely updates of shareable links in the table.    
+ }
+ \resumeItemListEnd
+\resumeSubSubheading{\textbf{\textit{Parquet file Data Upload}}}
+\resumeItemListStart
+
+ \resumeItem{\textbf{\textit{Description:}} Developed a Python script to read .parquet files from Azure Blob storage and write data to Azure Synapse and vice versa.}
+ \resumeItem{\textbf{Impact:} Accelerated ingestion and export cycles by \textbf{48\%}, improved data load accuracy to \textbf{99.8\%}, and reduced failed transfer reruns by \textbf{55\%} through automated alerting and retry visibility.}
+ \resumeItem{\textbf{Skills:} Python automation,\textbf{Performance Tuning}, Azure Services, CI/CD pipelines.}
+ \resumeItem{\textbf{Responsibilities:} Streamlined data transfer from parquet files in azure blob storage to Azure Synapse and from \textbf{Azure Synapse} to \textbf{Azure Blob Storage}. Implemented email alerts for job outcomes in the pipeline. 
+ }
+
+ 
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Project Engineer - Wipro}{Nov 2018 - Dec 2020}
+      {\textbf{Uber} (Client)}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Successfully led a team of 12 in the PST timezone, creating a CSAT (Customer Satisfaction) dashboard to track customer satisfaction rates for all BI platforms, resulting in improved team productivity by \textbf{18\%} and increased CSAT.}
+\resumeItem{Proactively resolved issues on business critical dashboards and ensured timely resolution of P0 priority tickets, preventing SLA violations.}
+\resumeItem{Troubleshoot Python-related errors and exceptions in \textbf{Jupyter Notebook}, highlighting teamwork and problem-solving abilities.
 }
+\resumeItem{Migrated legacy dashboards to \textbf{Google Data Studio} due to tool deprecation, optimizing visualisation and reporting functionalities.}
+      
 
-\section*{Professional Summary}
-Software Engineer with X+ years of experience building scalable backend systems and user-facing applications.
-Strong background in distributed systems, cloud services, and clean software design.
-Known for shipping reliable features quickly and collaborating effectively across product and engineering teams.
+      \resumeItemListEnd
 
-\section*{Technical Skills}
-\textbf{Languages:} Python, Java, JavaScript/TypeScript, Go, SQL \\
-\textbf{Frameworks:} React, Node.js, Spring Boot, Django, FastAPI \\
-\textbf{Cloud/DevOps:} AWS, Docker, Kubernetes, Terraform, CI/CD, Linux \\
-\textbf{Databases:} PostgreSQL, MySQL, Redis, MongoDB \\
-\textbf{Practices:} System Design, REST APIs, Microservices, Testing, Agile/Scrum
+  \resumeSubHeadingListEnd
 
-\section*{Professional Experience}
-\role{Senior Software Engineer}{Month YYYY -- Present}{Company Name}{City, ST}
-\begin{itemize}
-  \item Led development of a high-throughput service processing XM+ requests/day, reducing p95 latency by X\%.
-  \item Designed and launched a feature that increased user conversion by X\% and generated \$X in annual revenue.
-  \item Implemented observability improvements (metrics, logs, tracing), cutting incident resolution time by X\%.
-  \item Mentored X engineers through design reviews and pair programming; improved team velocity and code quality.
-\end{itemize}
 
-\role{Software Engineer}{Month YYYY -- Month YYYY}{Company Name}{City, ST}
-\begin{itemize}
-  \item Built and maintained REST APIs used by web/mobile clients, supporting X+ monthly active users.
-  \item Automated deployment workflows with CI/CD, reducing release time from X hours to X minutes.
-  \item Refactored legacy modules into testable components, increasing coverage from X\% to X\%.
-\end{itemize}
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {SRM University}{Chennai, India}
+      {B.Tech - Information Technology - 8.55 CGPA}{2014 - 2018}
+      \resumeSubheading
+      {NMIMS}{Mumbai, India}
+      {Executive MBA - ITSM }{2021 - 2023}
+  \resumeSubHeadingListEnd
 
-\section*{Projects}
-\textbf{Project Name} \hfill \href{https://github.com/yourhandle/project}{GitHub Link} \\
-Tech: React, Node.js, PostgreSQL, Docker
-\begin{itemize}
-  \item Built a full-stack application that solves [problem] for [target users].
-  \item Implemented [key feature] and optimized performance by X\%.
-\end{itemize}
+% %-----------Certifications-----------
+% \section{Certifications}
+%   \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Cloud Digital Leader - Google Cloud} \\
+%      \textit{Issued Sep 2022 - Expires Sep 2025} \\
+%     }}
+%  \end{itemize}
 
-\textbf{Project Name} \hfill \href{https://your-demo-link.com}{Live Demo} \\
-Tech: Python, FastAPI, Redis, AWS
-\begin{itemize}
-  \item Developed a production-ready API with authentication, caching, and rate limiting.
-  \item Added CI tests and monitoring to ensure reliability and maintainability.
-\end{itemize}
 
-\section*{Education}
-\textbf{B.S. in Computer Science} \hfill Month YYYY \\
-University Name, City, ST \\
-Relevant Coursework: Data Structures, Algorithms, Operating Systems, Databases, Networks
-
-\section*{Certifications (Optional)}
-AWS Certified Developer -- Associate \hfill YYYY
-
+%-------------------------------------------
 \end{document}
